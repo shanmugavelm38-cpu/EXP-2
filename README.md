@@ -2,7 +2,7 @@
 
 | **Name:** | UMAS KARTHICK S | **Reg. No.:** | 26008603 |
 |---|---|---|---|
-| **Date:** | 2-11-2026 | **Batch / Section:** | 26ODJ153 |
+| **Date:** | 2-12-2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
